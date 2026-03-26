@@ -1,4 +1,4 @@
-from orderDetailPage import OrderDetailPage
+from .orderDetailPage import OrderDetailPage
 
 class OrderPage:
     def __init__(self, page):

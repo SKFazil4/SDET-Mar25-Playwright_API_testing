@@ -1,4 +1,4 @@
-from dashboardPage import DashboardPage
+from .dashboardPage import DashboardPage
 
 class LoginPage:
     def __init__(self, page):

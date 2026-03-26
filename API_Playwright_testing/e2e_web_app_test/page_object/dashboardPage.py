@@ -1,4 +1,4 @@
-from orderPage import OrderPage
+from .orderPage import OrderPage
 
 class DashboardPage:
     def __init__(self, page):
